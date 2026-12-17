@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "module-01",
+      "title": "Architecture Foundations",
+      "sourceDocument": "portfolio-demo-module-01.json"
+    }
+  ],
+  "terms": [
+    {
+      "id": "module-01:system-boundary",
+      "moduleId": "module-01",
+      "term": "System boundary",
+      "definition": "A stated limit that identifies which capabilities, actors, and responsibilities belong to the system under design.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-01.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-01:decision-record",
+      "moduleId": "module-01",
+      "term": "Architecture decision record",
+      "definition": "A concise, reviewable note capturing a significant design choice, its context, alternatives, and consequences.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-01.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-01:bounded-context",
+      "moduleId": "module-01",
+      "term": "Bounded context",
+      "definition": "A defined domain area within which a model and its terminology have consistent, agreed meaning.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-01.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-01:dependency-direction",
+      "moduleId": "module-01",
+      "term": "Dependency direction",
+      "definition": "The intended direction in which modules may rely on one another, used to limit coupling and protect boundaries.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-01.json", "page": 1, "section": "Original demonstration content" }
+    }
+  ]
+}

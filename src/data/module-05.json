@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "module-05",
+      "title": "Delivery and Operations",
+      "sourceDocument": "portfolio-demo-module-05.json"
+    }
+  ],
+  "terms": [
+    {
+      "id": "module-05:deployment-unit",
+      "moduleId": "module-05",
+      "term": "Deployment unit",
+      "definition": "A versioned package of software and configuration that can be promoted and installed as one releaseable item.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-05.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-05:health-probe",
+      "moduleId": "module-05",
+      "term": "Health probe",
+      "definition": "A runtime check used by a platform or operator to determine whether a process should receive traffic or be restarted.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-05.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-05:rollback-trigger",
+      "moduleId": "module-05",
+      "term": "Rollback trigger",
+      "definition": "A pre-agreed signal or condition that causes a release to be reverted to a previously accepted version.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-05.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-05:static-asset-path",
+      "moduleId": "module-05",
+      "term": "Static asset path",
+      "definition": "A resource address resolved relative to an application location so files continue to load when hosted below a domain root.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-05.json", "page": 1, "section": "Original demonstration content" }
+    }
+  ]
+}

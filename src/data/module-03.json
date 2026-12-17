@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "module-03",
+      "title": "Integration Patterns",
+      "sourceDocument": "portfolio-demo-module-03.json"
+    }
+  ],
+  "terms": [
+    {
+      "id": "module-03:adapter-boundary",
+      "moduleId": "module-03",
+      "term": "Adapter boundary",
+      "definition": "A translation point that lets an internal component interact with an external interface without adopting its details.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-03.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-03:contract-version",
+      "moduleId": "module-03",
+      "term": "Contract version",
+      "definition": "An identifier for a published interface shape that allows producers and consumers to coordinate compatible changes.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-03.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-03:event-envelope",
+      "moduleId": "module-03",
+      "term": "Event envelope",
+      "definition": "A consistent outer structure that carries event metadata such as its identifier, type, time, and schema reference.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-03.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-03:retry-policy",
+      "moduleId": "module-03",
+      "term": "Retry policy",
+      "definition": "Rules that determine whether and when a failed interaction is attempted again, including limits and delay behavior.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-03.json", "page": 1, "section": "Original demonstration content" }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "architects-pocket",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test",
+    "check": "node --check scripts/dev-server.mjs && node --check src/app/main.js && node --check src/state/app-state.js"
+  }
+}

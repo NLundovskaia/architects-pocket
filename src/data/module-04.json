@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "module-04",
+      "title": "Data and Persistence",
+      "sourceDocument": "portfolio-demo-module-04.json"
+    }
+  ],
+  "terms": [
+    {
+      "id": "module-04:authoritative-record",
+      "moduleId": "module-04",
+      "term": "Authoritative record",
+      "definition": "The designated persisted representation that downstream views consult when they need the accepted value of a piece of data.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-04.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-04:optimistic-conflict-check",
+      "moduleId": "module-04",
+      "term": "Optimistic conflict check",
+      "definition": "A pre-write comparison that detects whether stored content changed since a client last read it, without locking the record.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-04.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-04:retention-boundary",
+      "moduleId": "module-04",
+      "term": "Retention boundary",
+      "definition": "A documented rule that defines how long a category of data is kept and what event permits its removal.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-04.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-04:schema-migration",
+      "moduleId": "module-04",
+      "term": "Schema migration",
+      "definition": "A controlled transformation that moves stored records from one documented data shape to a later compatible shape.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-04.json", "page": 1, "section": "Original demonstration content" }
+    }
+  ]
+}

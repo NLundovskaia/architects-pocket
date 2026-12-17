@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "module-02",
+      "title": "Quality Attributes",
+      "sourceDocument": "portfolio-demo-module-02.json"
+    }
+  ],
+  "terms": [
+    {
+      "id": "module-02:graceful-degradation",
+      "moduleId": "module-02",
+      "term": "Graceful degradation",
+      "definition": "A planned reduction in capability that keeps essential user journeys available when a dependency or feature fails.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-02.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-02:availability-budget",
+      "moduleId": "module-02",
+      "term": "Availability budget",
+      "definition": "The portion of an agreed service-availability target that can be consumed by interruptions during a measurement period.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-02.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-02:idempotent-operation",
+      "moduleId": "module-02",
+      "term": "Idempotent operation",
+      "definition": "An operation whose repeated execution with the same request has the same intended effect as executing it once.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-02.json", "page": 1, "section": "Original demonstration content" }
+    },
+    {
+      "id": "module-02:observability-signal",
+      "moduleId": "module-02",
+      "term": "Observability signal",
+      "definition": "A recorded measurement or event that helps operators infer the internal condition of a running service.",
+      "topicIds": [],
+      "source": { "document": "portfolio-demo-module-02.json", "page": 1, "section": "Original demonstration content" }
+    }
+  ]
+}
